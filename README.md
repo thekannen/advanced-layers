@@ -48,6 +48,8 @@ with **Move Path** and choose a layer in the same list; all selected paths
 move in one step that **Undo** reverses. When the selected paths are on
 different layers the list shows **Mixed**.
 
+![The path panel with the Layer list under Draw Over Symbols](docs/images/path-layer.png)
+
 **Hide and lock.** A layer's eye hides its paths too, in the editor and in
 exports. A layer's lock keeps its paths out of Move Path's selection, so they
 can't be moved or deleted by mistake. With layers switched off in the Layers
@@ -68,6 +70,8 @@ while Layer Management is on):
   a `.layers.json` file of your choice, or loads presets from one (for
   another map, or a map moved without its presets file).
 
+![The Layers panel with the Presets list, Save, Save as... and the ... menu above the symbol layers](docs/images/presets.png)
+
 **Export with a preset.** When the map has presets (and Layer Management is
 on), Wonderdraft's **Export** options have a **Layers** list above "Open
 folder": **As shown** exports the layers as they are now; a preset exports
@@ -76,6 +80,8 @@ save dialog) your layers go back as they were. This works for every export
 type in that dialog, including types other mods add there, such as a
 Universal VTT export. The choice is kept while the map is open. (Verified
 live 2026-12-06, check G.)
+
+![Wonderdraft's Export options with the Layers list set to a preset](docs/images/export-layers.png)
 
 Presets are kept in `<map>.layers.json` beside the map file, written when you
 save the map. Copy or move that file with the map to keep them.
