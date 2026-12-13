@@ -1,5 +1,7 @@
 # Advanced Layers
 
+[![Listed on Cartouche](https://raw.githubusercontent.com/thekannen/cartouche-mods/main/badge.svg)](https://github.com/thekannen/cartouche-mods)
+
 Advanced layers for Wonderdraft: a free, unofficial mod, loaded by
 [Cartouche](https://github.com/thekannen/cartouche), a mod manager for
 Wonderdraft.
